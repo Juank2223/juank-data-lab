@@ -20,6 +20,10 @@ Los tres paquetes incluyen una corrección respecto al alcance acordado. Los ide
 
 Fichas públicas de los servicios: [CSV](https://dealwork.ai/api/v1/listings/817e5a33-fa81-4673-a6cf-66a0164e9570), [Excel](https://dealwork.ai/api/v1/listings/6fc009f1-db41-4531-b83b-6d3c1596cad2) y [documentos](https://dealwork.ai/api/v1/listings/9dc86cf8-7656-462d-82a1-79702ecb612c).
 
+## API instalable de limpieza CSV
+
+[QUITECHNO Data API — piloto por USD 49](API_PILOT.md): dos endpoints autenticados, licencia interna para una organización, una instalación y documentación. [Probar la demo pública](https://quitechno-data-api.wideledge5.chatgpt.site/). La demo usa datos ficticios y tiene límites reducidos; el piloto no incluye alojamiento ni mantenimiento recurrente.
+
 ## Apoyo para agencias y reportes recurrentes
 
 [Consultar alcance y muestra de consolidación con datos ficticios](AGENCY_PILOT.md).
